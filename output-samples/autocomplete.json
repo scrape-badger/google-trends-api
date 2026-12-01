@@ -1,0 +1,35 @@
+{
+  "query": "tesla",
+  "results": [
+    {
+      "title": "Tesla",
+      "type": "Automobile make",
+      "mid": "/m/0j6n6s8",
+      "link": "https://trends.google.com/trends/explore?q=%2Fm%2F0j6n6s8&hl=en-US"
+    },
+    {
+      "title": "Tesla Model Y",
+      "type": "SUV",
+      "mid": "/g/11gb_4f22x",
+      "link": "https://trends.google.com/trends/explore?q=%2Fg%2F11gb_4f22x&hl=en-US"
+    },
+    {
+      "title": "Tesla",
+      "type": "Band",
+      "mid": "/m/036wfx",
+      "link": "https://trends.google.com/trends/explore?q=%2Fm%2F036wfx&hl=en-US"
+    },
+    {
+      "title": "Tesla",
+      "type": "Automotive company",
+      "mid": "/m/0dr90d",
+      "link": "https://trends.google.com/trends/explore?q=%2Fm%2F0dr90d&hl=en-US"
+    },
+    {
+      "title": "Tesla Model 3",
+      "type": "Luxury vehicle",
+      "mid": "/g/11c3x48pb7",
+      "link": "https://trends.google.com/trends/explore?q=%2Fg%2F11c3x48pb7&hl=en-US"
+    }
+  ]
+}
