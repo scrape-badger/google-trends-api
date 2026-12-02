@@ -9,301 +9,301 @@
     {
       "region": "Utah",
       "region_code": "US-UT",
-      "value": 56,
-      "max_value_index": 0
-    },
-    {
-      "region": "Florida",
-      "region_code": "US-FL",
-      "value": 53,
+      "value": 70,
       "max_value_index": 0
     },
     {
       "region": "Arizona",
       "region_code": "US-AZ",
-      "value": 52,
+      "value": 62,
       "max_value_index": 0
     },
     {
       "region": "Hawaii",
       "region_code": "US-HI",
-      "value": 51,
+      "value": 60,
       "max_value_index": 0
     },
     {
-      "region": "Colorado",
-      "region_code": "US-CO",
-      "value": 48,
+      "region": "Florida",
+      "region_code": "US-FL",
+      "value": 59,
       "max_value_index": 0
     },
     {
       "region": "Minnesota",
       "region_code": "US-MN",
-      "value": 48,
+      "value": 55,
+      "max_value_index": 0
+    },
+    {
+      "region": "Colorado",
+      "region_code": "US-CO",
+      "value": 53,
       "max_value_index": 0
     },
     {
       "region": "Nevada",
       "region_code": "US-NV",
-      "value": 46,
+      "value": 52,
       "max_value_index": 0
     },
     {
       "region": "California",
       "region_code": "US-CA",
-      "value": 45,
+      "value": 51,
       "max_value_index": 0
     },
     {
       "region": "Washington",
       "region_code": "US-WA",
-      "value": 44,
-      "max_value_index": 0
-    },
-    {
-      "region": "New Jersey",
-      "region_code": "US-NJ",
-      "value": 41,
-      "max_value_index": 0
-    },
-    {
-      "region": "Georgia",
-      "region_code": "US-GA",
-      "value": 40,
-      "max_value_index": 0
-    },
-    {
-      "region": "Texas",
-      "region_code": "US-TX",
-      "value": 40,
-      "max_value_index": 0
-    },
-    {
-      "region": "South Carolina",
-      "region_code": "US-SC",
-      "value": 40,
+      "value": 50,
       "max_value_index": 0
     },
     {
       "region": "North Carolina",
       "region_code": "US-NC",
-      "value": 39,
+      "value": 46,
+      "max_value_index": 0
+    },
+    {
+      "region": "South Carolina",
+      "region_code": "US-SC",
+      "value": 46,
+      "max_value_index": 0
+    },
+    {
+      "region": "Texas",
+      "region_code": "US-TX",
+      "value": 46,
+      "max_value_index": 0
+    },
+    {
+      "region": "New Jersey",
+      "region_code": "US-NJ",
+      "value": 44,
+      "max_value_index": 0
+    },
+    {
+      "region": "Georgia",
+      "region_code": "US-GA",
+      "value": 43,
       "max_value_index": 0
     },
     {
       "region": "Idaho",
       "region_code": "US-ID",
-      "value": 38,
+      "value": 42,
       "max_value_index": 0
     },
     {
-      "region": "Oregon",
-      "region_code": "US-OR",
-      "value": 38,
-      "max_value_index": 0
-    },
-    {
-      "region": "New Hampshire",
-      "region_code": "US-NH",
-      "value": 37,
-      "max_value_index": 0
-    },
-    {
-      "region": "Connecticut",
-      "region_code": "US-CT",
-      "value": 37,
+      "region": "Michigan",
+      "region_code": "US-MI",
+      "value": 42,
       "max_value_index": 0
     },
     {
       "region": "Tennessee",
       "region_code": "US-TN",
-      "value": 37,
+      "value": 42,
+      "max_value_index": 0
+    },
+    {
+      "region": "Connecticut",
+      "region_code": "US-CT",
+      "value": 41,
       "max_value_index": 0
     },
     {
       "region": "Virginia",
       "region_code": "US-VA",
+      "value": 41,
+      "max_value_index": 0
+    },
+    {
+      "region": "Oregon",
+      "region_code": "US-OR",
+      "value": 40,
+      "max_value_index": 0
+    },
+    {
+      "region": "Kansas",
+      "region_code": "US-KS",
+      "value": 40,
+      "max_value_index": 0
+    },
+    {
+      "region": "New Hampshire",
+      "region_code": "US-NH",
+      "value": 40,
+      "max_value_index": 0
+    },
+    {
+      "region": "Massachusetts",
+      "region_code": "US-MA",
+      "value": 40,
+      "max_value_index": 0
+    },
+    {
+      "region": "Wisconsin",
+      "region_code": "US-WI",
+      "value": 38,
+      "max_value_index": 0
+    },
+    {
+      "region": "Delaware",
+      "region_code": "US-DE",
+      "value": 38,
+      "max_value_index": 0
+    },
+    {
+      "region": "Illinois",
+      "region_code": "US-IL",
       "value": 37,
       "max_value_index": 0
     },
     {
       "region": "Missouri",
       "region_code": "US-MO",
-      "value": 36,
-      "max_value_index": 0
-    },
-    {
-      "region": "Kansas",
-      "region_code": "US-KS",
-      "value": 36,
-      "max_value_index": 0
-    },
-    {
-      "region": "Michigan",
-      "region_code": "US-MI",
-      "value": 35,
-      "max_value_index": 0
-    },
-    {
-      "region": "Wisconsin",
-      "region_code": "US-WI",
-      "value": 35,
+      "value": 37,
       "max_value_index": 0
     },
     {
       "region": "New York",
       "region_code": "US-NY",
-      "value": 34,
-      "max_value_index": 0
-    },
-    {
-      "region": "Delaware",
-      "region_code": "US-DE",
-      "value": 34,
-      "max_value_index": 0
-    },
-    {
-      "region": "Massachusetts",
-      "region_code": "US-MA",
-      "value": 33,
-      "max_value_index": 0
-    },
-    {
-      "region": "Illinois",
-      "region_code": "US-IL",
-      "value": 33,
-      "max_value_index": 0
-    },
-    {
-      "region": "Alabama",
-      "region_code": "US-AL",
-      "value": 33,
-      "max_value_index": 0
-    },
-    {
-      "region": "Maryland",
-      "region_code": "US-MD",
-      "value": 33,
-      "max_value_index": 0
-    },
-    {
-      "region": "Louisiana",
-      "region_code": "US-LA",
-      "value": 32,
-      "max_value_index": 0
-    },
-    {
-      "region": "Vermont",
-      "region_code": "US-VT",
-      "value": 32,
-      "max_value_index": 0
-    },
-    {
-      "region": "Ohio",
-      "region_code": "US-OH",
-      "value": 32,
-      "max_value_index": 0
-    },
-    {
-      "region": "Arkansas",
-      "region_code": "US-AR",
-      "value": 31,
-      "max_value_index": 0
-    },
-    {
-      "region": "Pennsylvania",
-      "region_code": "US-PA",
-      "value": 31,
+      "value": 37,
       "max_value_index": 0
     },
     {
       "region": "Nebraska",
       "region_code": "US-NE",
-      "value": 31,
+      "value": 36,
       "max_value_index": 0
     },
     {
-      "region": "Rhode Island",
-      "region_code": "US-RI",
-      "value": 31,
+      "region": "Ohio",
+      "region_code": "US-OH",
+      "value": 36,
+      "max_value_index": 0
+    },
+    {
+      "region": "Maryland",
+      "region_code": "US-MD",
+      "value": 36,
+      "max_value_index": 0
+    },
+    {
+      "region": "Vermont",
+      "region_code": "US-VT",
+      "value": 36,
+      "max_value_index": 0
+    },
+    {
+      "region": "Louisiana",
+      "region_code": "US-LA",
+      "value": 35,
+      "max_value_index": 0
+    },
+    {
+      "region": "Alabama",
+      "region_code": "US-AL",
+      "value": 35,
+      "max_value_index": 0
+    },
+    {
+      "region": "Arkansas",
+      "region_code": "US-AR",
+      "value": 35,
       "max_value_index": 0
     },
     {
       "region": "Indiana",
       "region_code": "US-IN",
-      "value": 30,
+      "value": 34,
       "max_value_index": 0
     },
     {
-      "region": "Montana",
-      "region_code": "US-MT",
-      "value": 29,
-      "max_value_index": 0
-    },
-    {
-      "region": "New Mexico",
-      "region_code": "US-NM",
-      "value": 29,
+      "region": "Rhode Island",
+      "region_code": "US-RI",
+      "value": 34,
       "max_value_index": 0
     },
     {
       "region": "Kentucky",
       "region_code": "US-KY",
-      "value": 28,
+      "value": 34,
       "max_value_index": 0
     },
     {
-      "region": "Oklahoma",
-      "region_code": "US-OK",
-      "value": 28,
+      "region": "Pennsylvania",
+      "region_code": "US-PA",
+      "value": 32,
+      "max_value_index": 0
+    },
+    {
+      "region": "Montana",
+      "region_code": "US-MT",
+      "value": 32,
+      "max_value_index": 0
+    },
+    {
+      "region": "New Mexico",
+      "region_code": "US-NM",
+      "value": 32,
       "max_value_index": 0
     },
     {
       "region": "Iowa",
       "region_code": "US-IA",
-      "value": 27,
+      "value": 31,
+      "max_value_index": 0
+    },
+    {
+      "region": "Oklahoma",
+      "region_code": "US-OK",
+      "value": 30,
       "max_value_index": 0
     },
     {
       "region": "District of Columbia",
       "region_code": "US-DC",
-      "value": 27,
+      "value": 30,
       "max_value_index": 0
     },
     {
       "region": "Alaska",
       "region_code": "US-AK",
-      "value": 26,
+      "value": 29,
       "max_value_index": 0
     },
     {
       "region": "Maine",
       "region_code": "US-ME",
-      "value": 26,
+      "value": 29,
       "max_value_index": 0
     },
     {
       "region": "North Dakota",
       "region_code": "US-ND",
-      "value": 26,
+      "value": 28,
       "max_value_index": 0
     },
     {
       "region": "South Dakota",
       "region_code": "US-SD",
-      "value": 24,
+      "value": 27,
       "max_value_index": 0
     },
     {
       "region": "Mississippi",
       "region_code": "US-MS",
-      "value": 23,
+      "value": 26,
       "max_value_index": 0
     },
     {
       "region": "West Virginia",
       "region_code": "US-WV",
-      "value": 18,
+      "value": 20,
       "max_value_index": 0
     }
   ],

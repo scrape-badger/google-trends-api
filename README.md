@@ -162,7 +162,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/interest.mjs) · [cURL](examples/curl/interest.sh) · [Output sample](output-samples/interest.json) (21 KB)
+[Node.js](examples/nodejs/interest.mjs) · [cURL](examples/curl/interest.sh) · [Output sample](output-samples/interest.json) (22 KB)
 
 ### Get five years of interest worldwide
 
@@ -260,7 +260,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/related.mjs) · [cURL](examples/curl/related.sh) · [Output sample](output-samples/related.json) (10 KB)
+[Node.js](examples/nodejs/related.mjs) · [cURL](examples/curl/related.sh) · [Output sample](output-samples/related.json) (11 KB)
 
 ### Get trending searches
 
@@ -290,7 +290,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/trending.mjs) · [cURL](examples/curl/trending.sh) · [Output sample](output-samples/trending.json) (102 KB)
+[Node.js](examples/nodejs/trending.mjs) · [cURL](examples/curl/trending.sh) · [Output sample](output-samples/trending.json) (111 KB)
 
 ### Find the Trends topic for a term
 
@@ -339,13 +339,13 @@ A real response from `GET /v1/google/trends/interest`, trimmed to the first item
       "values": [
         {
           "query": "chatgpt",
-          "value": 93,
-          "extracted_value": 1
+          "value": 96,
+          "extracted_value": 96
         },
         {
           "query": "gemini",
-          "value": 29,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         }
       ]
     },
@@ -355,18 +355,29 @@ A real response from `GET /v1/google/trends/interest`, trimmed to the first item
       "values": [
         {
           "query": "chatgpt",
-          "value": 100,
-          "extracted_value": 1
+          "value": 98,
+          "extracted_value": 98
         },
         {
           "query": "gemini",
           "value": 30,
-          "extracted_value": 1
+          "extracted_value": 30
         }
       ]
     }
   ],
-  "averages": [],
+  "averages": [
+    {
+      "query": "chatgpt",
+      "value": 86,
+      "extracted_value": 86
+    },
+    {
+      "query": "gemini",
+      "value": 34,
+      "extracted_value": 34
+    }
+  ],
   "query": "chatgpt,gemini,claude"
 }
 ```

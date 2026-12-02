@@ -6,18 +6,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 93,
-          "extracted_value": 1
+          "value": 96,
+          "extracted_value": 96
         },
         {
           "query": "gemini",
-          "value": 29,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
           "value": 8,
-          "extracted_value": 1
+          "extracted_value": 8
         }
       ]
     },
@@ -27,18 +27,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 100,
-          "extracted_value": 1
+          "value": 98,
+          "extracted_value": 98
         },
         {
           "query": "gemini",
           "value": 30,
-          "extracted_value": 1
+          "extracted_value": 30
         },
         {
           "query": "claude",
           "value": 7,
-          "extracted_value": 1
+          "extracted_value": 7
         }
       ]
     },
@@ -48,18 +48,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
-          "value": 26,
-          "extracted_value": 1
+          "value": 27,
+          "extracted_value": 27
         },
         {
           "query": "claude",
           "value": 7,
-          "extracted_value": 1
+          "extracted_value": 7
         }
       ]
     },
@@ -69,18 +69,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 61,
-          "extracted_value": 1
+          "value": 66,
+          "extracted_value": 66
         },
         {
           "query": "gemini",
-          "value": 22,
-          "extracted_value": 1
+          "value": 23,
+          "extracted_value": 23
         },
         {
           "query": "claude",
           "value": 6,
-          "extracted_value": 1
+          "extracted_value": 6
         }
       ]
     },
@@ -90,18 +90,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 63,
-          "extracted_value": 1
+          "value": 66,
+          "extracted_value": 66
         },
         {
           "query": "gemini",
-          "value": 21,
-          "extracted_value": 1
+          "value": 22,
+          "extracted_value": 22
         },
         {
           "query": "claude",
           "value": 7,
-          "extracted_value": 1
+          "extracted_value": 7
         }
       ]
     },
@@ -111,18 +111,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 80,
-          "extracted_value": 1
+          "value": 84,
+          "extracted_value": 84
         },
         {
           "query": "gemini",
           "value": 27,
-          "extracted_value": 1
+          "extracted_value": 27
         },
         {
           "query": "claude",
           "value": 9,
-          "extracted_value": 1
+          "extracted_value": 9
         }
       ]
     },
@@ -132,18 +132,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 89,
-          "extracted_value": 1
+          "value": 92,
+          "extracted_value": 92
         },
         {
           "query": "gemini",
           "value": 30,
-          "extracted_value": 1
+          "extracted_value": 30
         },
         {
           "query": "claude",
-          "value": 11,
-          "extracted_value": 1
+          "value": 12,
+          "extracted_value": 12
         }
       ]
     },
@@ -153,18 +153,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 87,
-          "extracted_value": 1
+          "value": 92,
+          "extracted_value": 92
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 28,
+          "extracted_value": 28
         },
         {
           "query": "claude",
-          "value": 12,
-          "extracted_value": 1
+          "value": 13,
+          "extracted_value": 13
         }
       ]
     },
@@ -174,18 +174,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 89,
-          "extracted_value": 1
+          "value": 93,
+          "extracted_value": 93
         },
         {
           "query": "gemini",
-          "value": 30,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
           "value": 13,
-          "extracted_value": 1
+          "extracted_value": 13
         }
       ]
     },
@@ -195,18 +195,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 97,
-          "extracted_value": 1
+          "value": 100,
+          "extracted_value": 100
         },
         {
           "query": "gemini",
-          "value": 29,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         },
         {
           "query": "claude",
-          "value": 16,
-          "extracted_value": 1
+          "value": 17,
+          "extracted_value": 17
         }
       ]
     },
@@ -216,18 +216,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 76,
-          "extracted_value": 1
+          "value": 81,
+          "extracted_value": 81
         },
         {
           "query": "gemini",
-          "value": 30,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
-          "value": 18,
-          "extracted_value": 1
+          "value": 19,
+          "extracted_value": 19
         }
       ]
     },
@@ -237,18 +237,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 87,
+          "extracted_value": 87
         },
         {
           "query": "gemini",
-          "value": 30,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
-          "value": 19,
-          "extracted_value": 1
+          "value": 20,
+          "extracted_value": 20
         }
       ]
     },
@@ -258,18 +258,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 84,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
-          "value": 33,
-          "extracted_value": 1
+          "value": 35,
+          "extracted_value": 35
         },
         {
           "query": "claude",
-          "value": 23,
-          "extracted_value": 1
+          "value": 25,
+          "extracted_value": 25
         }
       ]
     },
@@ -279,18 +279,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 91,
-          "extracted_value": 1
+          "value": 95,
+          "extracted_value": 95
         },
         {
           "query": "gemini",
-          "value": 37,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         },
         {
           "query": "claude",
-          "value": 35,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         }
       ]
     },
@@ -300,18 +300,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 91,
-          "extracted_value": 1
+          "value": 99,
+          "extracted_value": 99
         },
         {
           "query": "gemini",
-          "value": 35,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 31,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         }
       ]
     },
@@ -321,18 +321,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 78,
-          "extracted_value": 1
+          "value": 84,
+          "extracted_value": 84
         },
         {
           "query": "gemini",
-          "value": 32,
-          "extracted_value": 1
+          "value": 34,
+          "extracted_value": 34
         },
         {
           "query": "claude",
-          "value": 29,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         }
       ]
     },
@@ -342,18 +342,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 93,
-          "extracted_value": 1
+          "value": 97,
+          "extracted_value": 97
         },
         {
           "query": "gemini",
-          "value": 35,
-          "extracted_value": 1
+          "value": 39,
+          "extracted_value": 39
         },
         {
           "query": "claude",
-          "value": 32,
-          "extracted_value": 1
+          "value": 33,
+          "extracted_value": 33
         }
       ]
     },
@@ -363,18 +363,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 89,
-          "extracted_value": 1
+          "value": 92,
+          "extracted_value": 92
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 34,
-          "extracted_value": 1
+          "value": 36,
+          "extracted_value": 36
         }
       ]
     },
@@ -384,18 +384,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 87,
+          "extracted_value": 87
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 36,
+          "extracted_value": 36
         },
         {
           "query": "claude",
           "value": 33,
-          "extracted_value": 1
+          "extracted_value": 33
         }
       ]
     },
@@ -405,18 +405,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 87,
-          "extracted_value": 1
+          "value": 95,
+          "extracted_value": 95
         },
         {
           "query": "gemini",
-          "value": 38,
-          "extracted_value": 1
+          "value": 40,
+          "extracted_value": 40
         },
         {
           "query": "claude",
           "value": 35,
-          "extracted_value": 1
+          "extracted_value": 35
         }
       ]
     },
@@ -426,18 +426,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 90,
+          "extracted_value": 90
         },
         {
           "query": "gemini",
-          "value": 37,
-          "extracted_value": 1
+          "value": 40,
+          "extracted_value": 40
         },
         {
           "query": "claude",
           "value": 31,
-          "extracted_value": 1
+          "extracted_value": 31
         }
       ]
     },
@@ -447,18 +447,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 84,
-          "extracted_value": 1
+          "value": 89,
+          "extracted_value": 89
         },
         {
           "query": "gemini",
-          "value": 36,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 29,
-          "extracted_value": 1
+          "value": 30,
+          "extracted_value": 30
         }
       ]
     },
@@ -468,18 +468,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 82,
-          "extracted_value": 1
+          "value": 87,
+          "extracted_value": 87
         },
         {
           "query": "gemini",
-          "value": 36,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         },
         {
           "query": "claude",
-          "value": 28,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         }
       ]
     },
@@ -489,18 +489,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 82,
-          "extracted_value": 1
+          "value": 86,
+          "extracted_value": 86
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 36,
+          "extracted_value": 36
         },
         {
           "query": "claude",
           "value": 28,
-          "extracted_value": 1
+          "extracted_value": 28
         }
       ]
     },
@@ -510,18 +510,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 81,
-          "extracted_value": 1
+          "value": 84,
+          "extracted_value": 84
         },
         {
           "query": "gemini",
-          "value": 37,
-          "extracted_value": 1
+          "value": 39,
+          "extracted_value": 39
         },
         {
           "query": "claude",
-          "value": 28,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         }
       ]
     },
@@ -531,18 +531,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 80,
-          "extracted_value": 1
+          "value": 84,
+          "extracted_value": 84
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 36,
+          "extracted_value": 36
         },
         {
           "query": "claude",
-          "value": 37,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         }
       ]
     },
@@ -552,18 +552,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 84,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 32,
-          "extracted_value": 1
+          "value": 33,
+          "extracted_value": 33
         }
       ]
     },
@@ -573,18 +573,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 86,
+          "extracted_value": 86
         },
         {
           "query": "gemini",
-          "value": 35,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 35,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         }
       ]
     },
@@ -594,18 +594,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 76,
-          "extracted_value": 1
+          "value": 81,
+          "extracted_value": 81
         },
         {
           "query": "gemini",
-          "value": 32,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
-          "value": 29,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         }
       ]
     },
@@ -615,18 +615,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 75,
-          "extracted_value": 1
+          "value": 79,
+          "extracted_value": 79
         },
         {
           "query": "gemini",
-          "value": 30,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
-          "value": 29,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         }
       ]
     },
@@ -636,18 +636,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 72,
-          "extracted_value": 1
+          "value": 75,
+          "extracted_value": 75
         },
         {
           "query": "gemini",
-          "value": 28,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 30,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         }
       ]
     },
@@ -657,18 +657,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 74,
-          "extracted_value": 1
+          "value": 78,
+          "extracted_value": 78
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 31,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         }
       ]
     },
@@ -678,18 +678,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 74,
-          "extracted_value": 1
+          "value": 78,
+          "extracted_value": 78
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 24,
-          "extracted_value": 1
+          "value": 26,
+          "extracted_value": 26
         }
       ]
     },
@@ -699,18 +699,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 77,
-          "extracted_value": 1
+          "value": 78,
+          "extracted_value": 78
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 23,
-          "extracted_value": 1
+          "value": 25,
+          "extracted_value": 25
         }
       ]
     },
@@ -720,18 +720,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 72,
-          "extracted_value": 1
+          "value": 78,
+          "extracted_value": 78
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 22,
-          "extracted_value": 1
+          "value": 24,
+          "extracted_value": 24
         }
       ]
     },
@@ -741,18 +741,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 71,
-          "extracted_value": 1
+          "value": 76,
+          "extracted_value": 76
         },
         {
           "query": "gemini",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 21,
-          "extracted_value": 1
+          "value": 23,
+          "extracted_value": 23
         }
       ]
     },
@@ -762,18 +762,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 78,
-          "extracted_value": 1
+          "value": 79,
+          "extracted_value": 79
         },
         {
           "query": "gemini",
-          "value": 28,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         },
         {
           "query": "claude",
-          "value": 21,
-          "extracted_value": 1
+          "value": 22,
+          "extracted_value": 22
         }
       ]
     },
@@ -783,18 +783,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 80,
-          "extracted_value": 1
+          "value": 85,
+          "extracted_value": 85
         },
         {
           "query": "gemini",
-          "value": 31,
-          "extracted_value": 1
+          "value": 32,
+          "extracted_value": 32
         },
         {
           "query": "claude",
-          "value": 22,
-          "extracted_value": 1
+          "value": 24,
+          "extracted_value": 24
         }
       ]
     },
@@ -804,18 +804,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 84,
-          "extracted_value": 1
+          "value": 87,
+          "extracted_value": 87
         },
         {
           "query": "gemini",
           "value": 33,
-          "extracted_value": 1
+          "extracted_value": 33
         },
         {
           "query": "claude",
-          "value": 21,
-          "extracted_value": 1
+          "value": 22,
+          "extracted_value": 22
         }
       ]
     },
@@ -825,18 +825,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 91,
-          "extracted_value": 1
+          "value": 94,
+          "extracted_value": 94
         },
         {
           "query": "gemini",
-          "value": 36,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         },
         {
           "query": "claude",
-          "value": 22,
-          "extracted_value": 1
+          "value": 23,
+          "extracted_value": 23
         }
       ]
     },
@@ -846,18 +846,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 86,
-          "extracted_value": 1
+          "value": 91,
+          "extracted_value": 91
         },
         {
           "query": "gemini",
-          "value": 35,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 20,
-          "extracted_value": 1
+          "value": 21,
+          "extracted_value": 21
         }
       ]
     },
@@ -867,18 +867,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 78,
-          "extracted_value": 1
+          "value": 82,
+          "extracted_value": 82
         },
         {
           "query": "gemini",
           "value": 37,
-          "extracted_value": 1
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 20,
-          "extracted_value": 1
+          "value": 22,
+          "extracted_value": 22
         }
       ]
     },
@@ -888,18 +888,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 78,
-          "extracted_value": 1
+          "value": 81,
+          "extracted_value": 81
         },
         {
           "query": "gemini",
-          "value": 36,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         },
         {
           "query": "claude",
-          "value": 21,
-          "extracted_value": 1
+          "value": 23,
+          "extracted_value": 23
         }
       ]
     },
@@ -910,17 +910,17 @@
         {
           "query": "chatgpt",
           "value": 83,
-          "extracted_value": 1
+          "extracted_value": 83
         },
         {
           "query": "gemini",
-          "value": 38,
-          "extracted_value": 1
+          "value": 39,
+          "extracted_value": 39
         },
         {
           "query": "claude",
-          "value": 23,
-          "extracted_value": 1
+          "value": 24,
+          "extracted_value": 24
         }
       ]
     },
@@ -930,18 +930,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
-          "value": 37,
-          "extracted_value": 1
+          "value": 39,
+          "extracted_value": 39
         },
         {
           "query": "claude",
-          "value": 25,
-          "extracted_value": 1
+          "value": 27,
+          "extracted_value": 27
         }
       ]
     },
@@ -951,18 +951,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 93,
+          "extracted_value": 93
         },
         {
           "query": "gemini",
-          "value": 36,
-          "extracted_value": 1
+          "value": 38,
+          "extracted_value": 38
         },
         {
           "query": "claude",
-          "value": 26,
-          "extracted_value": 1
+          "value": 27,
+          "extracted_value": 27
         }
       ]
     },
@@ -972,18 +972,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 84,
-          "extracted_value": 1
+          "value": 91,
+          "extracted_value": 91
         },
         {
           "query": "gemini",
-          "value": 37,
-          "extracted_value": 1
+          "value": 39,
+          "extracted_value": 39
         },
         {
           "query": "claude",
-          "value": 26,
-          "extracted_value": 1
+          "value": 28,
+          "extracted_value": 28
         }
       ]
     },
@@ -993,18 +993,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
           "value": 37,
-          "extracted_value": 1
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 27,
-          "extracted_value": 1
+          "value": 28,
+          "extracted_value": 28
         }
       ]
     },
@@ -1014,18 +1014,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 87,
+          "extracted_value": 87
         },
         {
           "query": "gemini",
-          "value": 34,
-          "extracted_value": 1
+          "value": 37,
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 25,
-          "extracted_value": 1
+          "value": 26,
+          "extracted_value": 26
         }
       ]
     },
@@ -1035,18 +1035,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 83,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
           "value": 37,
-          "extracted_value": 1
+          "extracted_value": 37
         },
         {
           "query": "claude",
-          "value": 27,
-          "extracted_value": 1
+          "value": 28,
+          "extracted_value": 28
         }
       ]
     },
@@ -1056,18 +1056,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 86,
+          "extracted_value": 86
         },
         {
           "query": "gemini",
-          "value": 39,
-          "extracted_value": 1
+          "value": 40,
+          "extracted_value": 40
         },
         {
           "query": "claude",
-          "value": 28,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         }
       ]
     },
@@ -1077,18 +1077,18 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 64,
-          "extracted_value": 1
+          "value": 68,
+          "extracted_value": 68
         },
         {
           "query": "gemini",
-          "value": 29,
-          "extracted_value": 1
+          "value": 31,
+          "extracted_value": 31
         },
         {
           "query": "claude",
-          "value": 23,
-          "extracted_value": 1
+          "value": 24,
+          "extracted_value": 24
         }
       ]
     },
@@ -1098,22 +1098,38 @@
       "values": [
         {
           "query": "chatgpt",
-          "value": 85,
-          "extracted_value": 1
+          "value": 88,
+          "extracted_value": 88
         },
         {
           "query": "gemini",
-          "value": 39,
-          "extracted_value": 1
+          "value": 41,
+          "extracted_value": 41
         },
         {
           "query": "claude",
-          "value": 27,
-          "extracted_value": 1
+          "value": 29,
+          "extracted_value": 29
         }
       ]
     }
   ],
-  "averages": [],
+  "averages": [
+    {
+      "query": "chatgpt",
+      "value": 86,
+      "extracted_value": 86
+    },
+    {
+      "query": "gemini",
+      "value": 34,
+      "extracted_value": 34
+    },
+    {
+      "query": "claude",
+      "value": 25,
+      "extracted_value": 25
+    }
+  ],
   "query": "chatgpt,gemini,claude"
 }
